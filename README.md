@@ -6,7 +6,8 @@
 
 # ...in other words, I'm super into ellipses! 
 
-![GitHub activity](https://ghchart.rshah.org/EvanEdwards)
+[![GitHub activity](activity.svg)](https://github.com/EvanEdwards)
+
 [![/dev/null activity](https://dev-null.sh/@EvanEdwards/graph.svg?theme=dark)](https://dev-null.sh/@EvanEdwards)
 
 
